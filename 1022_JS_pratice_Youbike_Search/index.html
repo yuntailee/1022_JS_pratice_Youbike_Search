@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="reset.css" />
+    <link rel="stylesheet" href="style.css" />
+    <title>YouBike 即時資訊</title>
+  </head>
+  <body>
+    <header>
+      <h1 class="header_title">YouBike 即時資料查詢</h1>
+      <h2 class="header_source">
+        資料來源：<a
+          href="https://data.gov.tw/dataset/137993"
+          class="header_source_link"
+          >政府資料開放平台</a
+        >
+      </h2>
+      <div class="search_container">
+        <input
+          type="text"
+          id="search"
+          placeholder="可輸入關鍵字搜尋路名，例如：八德路"
+        />
+        <button id="search-button" onclick="search()" type="submit">
+          搜尋
+        </button>
+      </div>
+      <div class="search_container_border"></div>
+    </header>
+
+    <main>
+      <section id="result_area">
+        <span id="result_list_title"> </span>
+        <span id="result_list_address"> </span>
+      </section>
+    </main>
+    <script src="web.js"></script>
+  </body>
+</html>
